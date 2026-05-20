@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.qa-agency.json
+.qa-agency/
+tests/
+playwright-report/
+test-results/
+*.env
+.env*
